@@ -1,0 +1,13 @@
+# Compiled executables
+*.exe
+*.o
+*.obj
+
+# Report and distribution
+report/
+dist/
+dist2/
+
+# Python cache
+__pycache__/
+*.pyc
